@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Yoga Guru",
+    "slug": "yoga-guru",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.yoga.guru"
+    },
+    "android": {
+      "package": "com.yoga.guru",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Yoga Guru to access your camera to perform pose estimation."
+        }
+      ]
+    ]
+  }
+}
