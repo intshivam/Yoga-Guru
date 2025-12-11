@@ -71,3 +71,11 @@
 !**/ios/**/default.pbxuser
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+
+# Expo/React Native (for expo-yoga-classifier module)
+expo-yoga-classifier/node_modules/
+expo-yoga-classifier/build/
+expo-yoga-classifier/plugin/build/
+expo-yoga-classifier/.expo/
+expo-yoga-classifier/dist/
+*.tsbuildinfo

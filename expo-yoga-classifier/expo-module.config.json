@@ -1,0 +1,9 @@
+{
+  "platforms": ["android", "ios"],
+  "android": {
+    "modules": ["com.yogaguru.classifier.YogaClassifierModule"]
+  },
+  "ios": {
+    "modules": ["YogaClassifierModule"]
+  }
+}
