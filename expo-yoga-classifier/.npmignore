@@ -1,0 +1,63 @@
+# Source files (publish build artifacts only)
+src/
+plugin/src/
+
+# TypeScript config
+tsconfig.json
+plugin/tsconfig.json
+
+# Development files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+__tests__/
+__mocks__/
+coverage/
+.nyc_output/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Examples (optional - uncomment if you don't want to publish examples)
+# example/
+
+# Documentation source (keep compiled docs)
+# README.md
+# INTEGRATION.md
+# BUILD.md
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+circle.yml
+
+# Package manager
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# Build artifacts (publish these)
+# build/ - keep this
+# plugin/build/ - keep this
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+.env
+.env.*
