@@ -9,6 +9,16 @@
 .history
 .svn/
 
+# Node.js / Expo
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn.lock
+.expo/
+.expo-shared/
+dist/
+build/
+
 # IntelliJ related
 *.iml
 *.ipr

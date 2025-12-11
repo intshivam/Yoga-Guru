@@ -1,0 +1,20 @@
+{
+  "name": "yoga-guru",
+  "version": "1.0.0",
+  "description": "Yoga Guru - Personalized yoga trainer app",
+  "private": true,
+  "scripts": {
+    "expo:start": "cd apps/yoga-mobile && npm run start",
+    "expo:android": "cd apps/yoga-mobile && npm run android",
+    "expo:ios": "cd apps/yoga-mobile && npm run ios",
+    "expo:web": "cd apps/yoga-mobile && npm run web",
+    "expo:lint": "cd apps/yoga-mobile && npm run lint",
+    "flutter:run": "flutter run"
+  },
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  }
+}
